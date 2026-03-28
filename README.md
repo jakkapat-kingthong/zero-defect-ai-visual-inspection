@@ -39,7 +39,7 @@ In industrial manufacturing, manual quality inspection is prone to human error a
 The project is divided into two main micro-services running concurrently:
 1. **Inference Engine (`bolt_camera.py`):** Captures video frames, runs YOLOv11 inference via Roboflow, applies temporal smoothing logic, and logs anomalies (CSV + Image Evidence).
 2. **Control Room Dashboard (`dashboard.py`):** A Streamlit-based web application that actively monitors the CSV log, applies Data Engineering pipelines, and visualizes real-time KPIs and interactive charts.
-[![Zero Defect AI Demo](demo_cover.jpg)]
+[![Zero Defect AI Demo](demo_cover.jfif)]
 ---
 
 ## ✨ Key Features
