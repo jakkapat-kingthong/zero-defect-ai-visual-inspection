@@ -1,0 +1,17 @@
+# Exclude Python bytecode and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Exclude local environment files (if you have them)
+.venv/
+venv/
+ENV/
+
+# Exclude the bulk image logs (we only need the CSV to show it works)
+# We will keep the logs/ folder but ignore everything inside the images/ folder
+logs/images/
+
+# Optional: You can keep defect_log.csv to show as an example
+# logs/defect_log.csv
