@@ -27,7 +27,7 @@ An End-to-End, real-time computer vision and analytics solution designed to dete
 In industrial manufacturing, manual quality inspection is prone to human error and fatigue. **Zero Defect AI** solves this by utilizing a custom-trained Object Detection model to continuously monitor parts on a conveyor belt or assembly station. 
 
 ###  System Demonstration
-> **👉 [Watch the Full Video Demo Here](ใส่ลิงก์ YouTube หรือ Google Drive ของคุณตรงนี้)**
+> **👉 [Watch the Full Video Demo Here](https://youtu.be/Jl7QU6Myojc)**
 
 **(Optional: You can add a screenshot of your dashboard here)**
 `![Dashboard Screenshot](logs/images/your_screenshot_name.jpg)`
@@ -39,7 +39,7 @@ In industrial manufacturing, manual quality inspection is prone to human error a
 The project is divided into two main micro-services running concurrently:
 1. **Inference Engine (`bolt_camera.py`):** Captures video frames, runs YOLOv11 inference via Roboflow, applies temporal smoothing logic, and logs anomalies (CSV + Image Evidence).
 2. **Control Room Dashboard (`dashboard.py`):** A Streamlit-based web application that actively monitors the CSV log, applies Data Engineering pipelines, and visualizes real-time KPIs and interactive charts.
-
+[![Zero Defect AI Demo](demo_cover.jpg)]
 ---
 
 ## ✨ Key Features
